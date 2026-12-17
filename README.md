@@ -1,5 +1,5 @@
 # Hi, I'm Angel Mainali 👋
-**Python & AI/ML Developer Trainee Applicant** 
+**Data Analyst Trainee Applicant** 
 
 Undergraduate B.Sc. CSIT student at Patan Multiple Campus passionate about data engineering, automated analytical pipelines, and classical machine learning. 
 
